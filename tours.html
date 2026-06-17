@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tours | Razak Travel</title>
+  <meta name="description" content="Browse our premium collection of luxury tours across Kyrgyzstan." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="/tours.html" />
+  <meta property="og:title" content="Tours | Razak Travel" />
+  <meta property="og:description" content="Browse our premium collection of luxury tours across Kyrgyzstan." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="ambient ambient-three"></div>
+
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="brand" href="index.html" aria-label="Razak Travel home">
+          <span class="brand-mark"></span>
+          <span class="brand-copy">
+            <strong>Razak Travel</strong>
+            <small data-i18n="brandTag">Люкс туризм студиясы</small>
+          </span>
+        </a>
+
+        <button class="mobile-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-panel" id="navPanel">
+          <div class="nav-links">
+            <a href="tours.html" class="is-active" data-i18n="menuTours">Турлар</a>
+            <a href="categories.html" data-i18n="menuDestinations">Багыттар</a>
+            <a href="index.html#about" data-i18n="menuAbout">Биз жөнүндө</a>
+            <a href="contact.html" data-i18n="menuContact">Байланыш</a>
+          </div>
+
+          <div class="nav-actions">
+            <div class="language-switcher" id="languageSwitcher"></div>
+            <a class="btn btn-whatsapp" href="https://wa.me/996776660062" target="_blank" rel="noreferrer" data-i18n="whatsappNow">WhatsApp</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-intro">
+        <div class="container">
+          <h1 data-i18n="toursPageTitle">Биздин Турлар</h1>
+          <p data-i18n="toursPageDescription">Кыргызстандын эң укмуштуу жерлерине биздин эң мыкты турларды табыңыз.</p>
+          <div class="search-bar" style="margin: 24px auto 0;">
+            <span class="search-icon">&#x1F50D;</span>
+            <input type="text" id="searchInput" placeholder="Турларды издөө..." data-i18n-placeholder="searchPlaceholder" autocomplete="off" />
+            <div id="searchResults" class="search-results-container"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 0;">
+        <div class="container">
+          <div class="category-bar reveal" id="categoryFilters"></div>
+          <div class="tour-grid" id="tourGrid"></div>
+        </div>
+      </section>
+
+      <section class="section testimonials-section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <span class="eyebrow" data-i18n="testimonialsTitle">Кардарлар эмне дейт</span>
+              <h2 data-i18n="testimonialsTitle">Кардарлар эмне дейт</h2>
+            </div>
+          </div>
+
+          <div class="testimonial-slider" id="testimonialSlider"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div>
+          <strong>Razak Travel</strong>
+          <p data-i18n="footerTag">Кыргызстандагы люкс туризм студиясы.</p>
+        </div>
+        <div class="footer-links">
+          <a href="https://instagram.com/razak.travel" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="https://wa.me/996776660062" target="_blank" rel="noreferrer">WhatsApp</a>
+          <a href="tel:+996776660062" data-i18n="contactCall">Чалуу</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <button class="scroll-to-top" id="scrollToTop" type="button" aria-label="Scroll to top">&uarr;</button>
+
+  <div class="floating-whatsapp">
+    <button class="floating-main" id="floatingWhatsappToggle" type="button">
+      <span>WA</span>
+    </button>
+    <div class="floating-panel glass-card" id="floatingWhatsappPanel">
+      <a href="#" data-whatsapp-action="book" data-i18n="quickBook">Тур брондөө</a>
+      <a href="#" data-whatsapp-action="question" data-i18n="quickQuestion">Суроо берүү</a>
+      <a href="#" data-whatsapp-action="vip" data-i18n="quickVip">VIP Тур</a>
+      <a href="#" data-whatsapp-action="custom" data-i18n="quickCustom">Ыңгайлаштырылган сапар</a>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/tours.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/slider.js"></script>
+</body>
+</html>

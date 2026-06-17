@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Razak Travel | Premium Cinematic Journeys</title>
+  <meta name="description" content="Razak Travel delivers premium cinematic journeys across Kyrgyzstan with luxury tours, seamless booking, and VIP travel experiences." />
+  <meta name="keywords" content="Kyrgyzstan tours, luxury travel, premium tours, Central Asia, travel agency" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="/" />
+  <meta property="og:title" content="Razak Travel | Premium Cinematic Journeys" />
+  <meta property="og:description" content="Premium cinematic journeys across Kyrgyzstan." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="ambient ambient-three"></div>
+
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="brand" href="index.html" aria-label="Razak Travel home">
+          <span class="brand-mark"></span>
+          <span class="brand-copy">
+            <strong>Razak Travel</strong>
+            <small data-i18n="brandTag">Люкс туризм студиясы</small>
+          </span>
+        </a>
+
+        <button class="mobile-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-panel" id="navPanel">
+          <div class="nav-links">
+            <a href="tours.html" data-i18n="menuTours">Турлар</a>
+            <a href="categories.html" data-i18n="menuDestinations">Багыттар</a>
+            <a href="index.html#about" data-i18n="menuAbout">Биз жөнүндө</a>
+            <a href="contact.html" data-i18n="menuContact">Байланыш</a>
+          </div>
+
+          <div class="nav-actions">
+            <div class="language-switcher" id="languageSwitcher"></div>
+            <a class="btn btn-whatsapp" id="headerWhatsapp" href="https://wa.me/996776660062" target="_blank" rel="noreferrer" data-i18n="whatsappNow">WhatsApp</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-media" id="heroMedia"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content reveal">
+          <div class="eyebrow" data-i18n="heroEyebrow">Кыргызстан боюнча премиум саякаттар</div>
+          <h1 data-i18n="heroTitle">Кыргызстан боюнча премиум кинематогрфиялык саякаттар.</h1>
+          <p data-i18n="heroDescription">Тоолорду, көлдөрдү жана эл аралык стандарттагы люкс багыттарды ачыңыз.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="heroWhatsapp" href="https://wa.me/996776660062" target="_blank" rel="noreferrer" data-i18n="bookViaWhatsapp">WhatsApp аркылуу брондөө</a>
+            <a class="btn btn-secondary" href="#tours" data-i18n="exploreTours">Турларды көрүү</a>
+          </div>
+
+          <div class="hero-stats">
+            <article class="stat-card glass-card">
+              <span id="tourCount">0</span>
+              <small data-i18n="statTours">Премиум турлар</small>
+            </article>
+            <article class="stat-card glass-card">
+              <span id="categoryCount">0</span>
+              <small data-i18n="statDestinations">Багыттар</small>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section tours-section" id="tours">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <span class="eyebrow" data-i18n="toursEyebrow">Атактуу коллекция</span>
+              <h2 data-i18n="toursTitle">Кинематогрфиялык энергия менен люкс турлар</h2>
+            </div>
+            <p data-i18n="toursDescription">Supabase каталогуңуздагы динамикалык турлар, премиум, ылдам, мобилдик-биринчи тажрыйба менен.</p>
+          </div>
+
+          <div class="category-bar reveal" id="categoryFilters"></div>
+          <div class="tour-grid" id="tourGrid"></div>
+        </div>
+      </section>
+
+      <section class="section destinations-section" id="destinations">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <span class="eyebrow" data-i18n="destinationsEyebrow">Мыкты багыттар</span>
+              <h2 data-i18n="destinationsTitle">Атмосферасы бар, ызы-чуусуз жерлер</h2>
+            </div>
+            <p data-i18n="destinationsDescription">Категориялар таблицасынан түзүлгөн минималдуу багыт карточкалары.</p>
+          </div>
+
+          <div class="destination-grid" id="destinationGrid"></div>
+        </div>
+      </section>
+
+      <section class="section testimonials-section" id="testimonials">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <span class="eyebrow" data-i18n="testimonialsTitle">Кардарлар эмне дейт</span>
+              <h2 data-i18n="testimonialsTitle">Кардарлар эмне дейт</h2>
+            </div>
+          </div>
+
+          <div class="testimonial-slider" id="testimonialSlider"></div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="container about-layout reveal">
+          <div class="about-copy">
+            <span class="eyebrow" data-i18n="aboutEyebrow">Эмне үчүн Razak Travel</span>
+            <h2 data-i18n="aboutTitle">Биринчи көрүүдөн акыркы брондого чейин премиум сезимге ээ</h2>
+            <p data-i18n="aboutDescription">Биз кинематогрфиялык окуяларды, ишенимдүү жергиликтүү билимди жана мыкты тейлөөнү бириктирип, эл аралык, элеганттуу жана жеңил сезилген туристтик брендди түзөбүз.</p>
+          </div>
+
+          <div class="about-panels stagger-children">
+            <article class="glass-card about-card">
+              <strong data-i18n="aboutPointOneTitle">WhatsApp-ыңгайлуулугу</strong>
+              <p data-i18n="aboutPointOneBody">Тез суроо, брондого колдоо, VIP өтүнүчтөр жана ыңгайлаштырылган маршруттар бир премиум агымда.</p>
+            </article>
+            <article class="glass-card about-card">
+              <strong data-i18n="aboutPointTwoTitle">Көп тилдүүлүк</strong>
+              <p data-i18n="aboutPointTwoBody">Кыргызча, Русский, English, Қазақша интерфейстери оңой байланыш жана жогорку ишеним үчүн.</p>
+            </article>
+            <article class="glass-card about-card">
+              <strong data-i18n="aboutPointThreeTitle">Динамикалык каталог</strong>
+              <p data-i18n="aboutPointThreeBody">Турлар, категориялар жана брондор татаал архитектурасыз учурдагы Supabase бэкендиңиз менен синхрондошот.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <span class="eyebrow" data-i18n="contactEyebrow">Байланыш</span>
+              <h2 data-i18n="contactTitle">Так, түз жана ишенимдүү</h2>
+            </div>
+            <p data-i18n="contactDescription">Кардарларыңыз чындап колдонгусу келген каналдар аркылуу Razak Travel менен байланышыңыз.</p>
+          </div>
+
+          <div class="contact-layout">
+            <div class="contact-actions reveal">
+              <a class="contact-action glass-card" href="https://wa.me/996776660062" target="_blank" rel="noreferrer">
+                <span class="contact-icon">WA</span>
+                <div>
+                  <strong data-i18n="contactWhatsapp">WhatsApp</strong>
+                  <p>+996 776 660 062</p>
+                </div>
+              </a>
+
+              <a class="contact-action glass-card instagram-card" href="https://instagram.com/razak.travel" target="_blank" rel="noreferrer">
+                <span class="contact-icon">IG</span>
+                <div>
+                  <strong data-i18n="contactInstagram">Instagram</strong>
+                  <p>@razak.travel</p>
+                </div>
+              </a>
+
+              <a class="contact-action glass-card" href="tel:+996776660062">
+                <span class="contact-icon">CL</span>
+                <div>
+                  <strong data-i18n="contactCall">Чалуу</strong>
+                  <p>+996 776 660 062</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="address-grid reveal">
+              <article class="address-card glass-card">
+                <span data-i18n="branchOne">1-Филиал</span>
+                <strong>Асаналиева 11</strong>
+                <p>Кызыл-Кыя шаары</p>
+                <p>Баткен областы</p>
+              </article>
+              <article class="address-card glass-card">
+                <span data-i18n="branchTwo">2-Филиал</span>
+                <strong>Боконбаева 14</strong>
+                <p>Бишкек шаары</p>
+                <p>Чуй областы</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div>
+          <strong>Razak Travel</strong>
+          <p data-i18n="footerTag">Кыргызстандагы люкс туризм студиясы.</p>
+        </div>
+        <div class="footer-links">
+          <a href="https://instagram.com/razak.travel" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="https://wa.me/996776660062" target="_blank" rel="noreferrer">WhatsApp</a>
+          <a href="tel:+996776660062" data-i18n="contactCall">Чалуу</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="booking-modal" id="bookingModal" aria-hidden="true">
+    <div class="booking-backdrop" data-close-modal></div>
+    <div class="booking-dialog glass-card">
+      <button class="modal-close" type="button" aria-label="Close" data-close-modal>&times;</button>
+      <div class="modal-copy">
+        <span class="eyebrow" data-i18n="bookingEyebrow">Сапарыңызды брондөө</span>
+        <h3 data-i18n="bookingTitle">Премиум турду брондөө</h3>
+        <p id="selectedTourLabel"></p>
+      </div>
+
+      <form id="bookingForm" class="booking-form">
+        <input type="hidden" id="tourId" name="tourId" />
+        <input type="hidden" id="tourName" name="tourName" />
+        <input type="hidden" id="tourPrice" name="tourPrice" />
+        <input type="hidden" id="categoryId" name="categoryId" />
+        <input type="hidden" id="categoryName" name="categoryName" />
+
+        <label>
+          <span data-i18n="fieldName">Аты</span>
+          <input id="userName" name="userName" type="text" required />
+        </label>
+        <label>
+          <span data-i18n="fieldPhone">Телефон / WhatsApp</span>
+          <input id="phoneNumber" name="phoneNumber" type="tel" required />
+        </label>
+        <div class="form-row">
+          <label>
+            <span data-i18n="fieldDate">Каалаган күн</span>
+            <input id="departureDate" name="departureDate" type="date" />
+          </label>
+          <label>
+            <span data-i18n="fieldSeats">Коноктор</span>
+            <input id="seatCount" name="seatCount" type="number" min="1" value="1" />
+          </label>
+        </div>
+        <label>
+          <span data-i18n="fieldNotes">Эскертүүлөр</span>
+          <textarea id="pickupNotes" name="pickupNotes" rows="4"></textarea>
+        </label>
+
+        <button class="btn btn-primary submit-btn" type="submit" data-i18n="submitBooking">Брондөө</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </div>
+
+  <button class="scroll-to-top" id="scrollToTop" type="button" aria-label="Scroll to top">&uarr;</button>
+
+  <div class="floating-whatsapp">
+    <button class="floating-main" id="floatingWhatsappToggle" type="button">
+      <span>WA</span>
+    </button>
+    <div class="floating-panel glass-card" id="floatingWhatsappPanel">
+      <a href="#" data-whatsapp-action="book" data-i18n="quickBook">Тур брондөө</a>
+      <a href="#" data-whatsapp-action="question" data-i18n="quickQuestion">Суроо берүү</a>
+      <a href="#" data-whatsapp-action="vip" data-i18n="quickVip">VIP Тур</a>
+      <a href="#" data-whatsapp-action="custom" data-i18n="quickCustom">Ыңгайлаштырылган сапар</a>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/slider.js"></script>
+</body>
+</html>
