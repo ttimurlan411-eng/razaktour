@@ -32,7 +32,7 @@
     });
 
     if (!results.length) {
-      container.innerHTML = '<div class="glass-card empty-state" style="padding: 20px; margin: 0;">No tours found for "' + escapeHtml(query) + '"</div>';
+      container.innerHTML = '<div class="glass-card empty-state" style="padding: 20px; margin: 0;">Турлар табылган жок: "' + escapeHtml(query) + '"</div>';
       container.classList.add('is-active');
       return;
     }
@@ -40,7 +40,7 @@
     container.innerHTML = results.slice(0, 6).map(tour => {
       const title = tour.title || 'Razak Travel';
       const image = tour.image_url || '';
-      return '<a href="tour-details.html?id=' + tour.id + '" class="glass-card search-result-item" style="display: flex; gap: 12px; padding: 12px; border-radius: 16px; align-items: center; margin-bottom: 4px;">'
+      return '<a href="tour-detail.html?id=' + tour.id + '" class="glass-card search-result-item" style="display: flex; gap: 12px; padding: 12px; border-radius: 16px; align-items: center; margin-bottom: 4px;">'
         + (image ? '<div style="width: 56px; height: 56px; border-radius: 12px; flex-shrink: 0; background-size: cover; background-position: center; background-image: linear-gradient(180deg, rgba(3,8,12,0.3), rgba(3,8,12,0.7)), url(\'' + image + '\');"></div>' : '')
         + '<div>'
           + '<strong style="font-size: 0.95rem;">' + escapeHtml(title) + '</strong>'

@@ -4,7 +4,7 @@
 
   async function loadTourDetails() {
     if (!tourId) {
-      showError('Tour not found');
+      showError('Тур табылган жок');
       return;
     }
 
@@ -23,7 +23,7 @@
 
       const tour = Array.isArray(tours) ? tours[0] : null;
       if (!tour) {
-        showError('Tour not found');
+        showError('Тур табылган жок');
         return;
       }
 
@@ -32,7 +32,7 @@
       renderContent(tour, category, departures);
     } catch (err) {
       console.error(err);
-      showError('Failed to load tour details');
+      showError('Маалыматты жүктөө мүмкүн болгон жок');
     }
   }
 

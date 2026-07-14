@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Турдун чоо-жайы | Razak Travel</title>
+  <meta name="description" content="Кыргызстан боюнча турлардын толук маалыматы — баа, маршрут, брондоо." />
+  <meta name="robots" content="index, follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/tour-detail.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="ambient ambient-three"></div>
+
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="brand" href="index.html" aria-label="Razak Travel башкы баракча">
+          <span class="brand-mark"></span>
+          <span class="brand-copy">
+            <strong>Razak Travel</strong>
+            <small>Туристтик компания</small>
+          </span>
+        </a>
+
+        <button class="mobile-menu-toggle" type="button" aria-label="Менюну ачуу" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-panel" id="navPanel">
+          <div class="nav-links">
+            <a href="tours.html">Турлар</a>
+            <a href="categories.html">Багыттар</a>
+            <a href="index.html#about">Биз жөнүндө</a>
+            <a href="contact.html">Байланыш</a>
+          </div>
+          <div class="nav-actions">
+            <div class="language-switcher" id="languageSwitcher"></div>
+            <a class="btn btn-whatsapp" href="https://wa.me/996776660062" target="_blank" rel="noreferrer"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Навигация">
+          <a href="index.html">Башкы</a>
+          <span class="bc-sep" aria-hidden="true">/</span>
+          <a href="tours.html">Турлар</a>
+          <span class="bc-sep" aria-hidden="true">/</span>
+          <span class="bc-current" id="bcTourName" aria-current="page">Тур</span>
+        </nav>
+      </div>
+
+      <div class="container">
+        <div class="gallery" id="gallerySection" role="region" aria-label="Тур галереясы">
+          <div class="gallery-main" id="galleryMain" role="button" tabindex="0" aria-label="Галереяны чоңойтуу">
+            <img id="galleryMainImg" src="" alt="" />
+            <span class="gallery-badge" id="galleryBadge"></span>
+            <button class="gallery-expand" aria-label="Толук экранда көрүү">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
+            </button>
+          </div>
+          <div class="gallery-thumbs" id="galleryThumbs" role="listbox" aria-label="Сүрөттөр"></div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="tour-layout">
+          <div class="tour-main-col">
+            <div id="tourHeader">
+              <div class="skeleton skeleton-title"></div>
+              <div class="skeleton skeleton-text" style="width:40%"></div>
+            </div>
+
+            <div class="shyrdak-divider" aria-hidden="true">
+              <svg width="32" height="16" viewBox="0 0 32 16">
+                <path d="M0 8 Q8 0 16 8 Q24 16 32 8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M4 8 Q12 2 20 8 Q28 14 32 8" fill="none" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+              </svg>
+            </div>
+
+            <div class="glass-card detail-card" id="descriptionCard">
+              <h2 class="card-title">Tур жөнүндө</h2>
+              <div class="description-text" id="tourDescription">
+                <div class="skeleton skeleton-text"></div>
+                <div class="skeleton skeleton-text" style="width:90%"></div>
+                <div class="skeleton skeleton-text" style="width:75%"></div>
+              </div>
+            </div>
+
+            <div class="glass-card detail-card" id="itineraryCard" style="display:none;">
+              <h2 class="card-title">Күндөн-күнгө маршрут</h2>
+              <div class="itinerary" id="itineraryList"></div>
+            </div>
+
+            <div class="glass-card detail-card" id="incExcCard" style="display:none;">
+              <h2 class="card-title">Эмне кирет / кирбейт</h2>
+              <div class="inc-exc-grid" id="incExcGrid"></div>
+            </div>
+          </div>
+
+          <div class="tour-side-col">
+            <div class="glass-card booking-widget" id="bookingWidget">
+              <div class="widget-price" id="widgetPrice">$0</div>
+              <div class="widget-price-label">адам башына</div>
+
+              <div class="widget-info" id="widgetInfo"></div>
+
+              <div class="guest-counter">
+                <span class="guest-counter-label">Коноктор</span>
+                <div class="guest-counter-controls">
+                  <button class="counter-btn" id="guestMinus" aria-label="Конокту азайтуу" disabled>&minus;</button>
+                  <span class="counter-value" id="guestCount" aria-live="polite">1</span>
+                  <button class="counter-btn" id="guestPlus" aria-label="Конокту кошуу">+</button>
+                </div>
+              </div>
+
+              <div class="total-price-row">
+                <span class="total-label">Жалпы баа</span>
+                <span class="total-value" id="totalPrice" aria-live="polite">$0</span>
+              </div>
+
+              <button class="btn btn-primary submit-btn" id="bookBtn" type="button"><i class="fas fa-calendar-check"></i> Брондоо</button>
+              <button class="btn btn-whatsapp submit-btn" id="whatsappBtn" type="button"><i class="fab fa-whatsapp"></i> WhatsApp аркылуу</button>
+              <p class="widget-note">Брондоо 2 мүнөт ичинде ишке ашат</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container" id="similarSection" style="display:none;">
+        <div class="section-heading">
+          <div>
+            <h2>Окшош турлар</h2>
+          </div>
+        </div>
+        <div class="similar-grid" id="similarGrid"></div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div>
+          <strong>Razak Travel</strong>
+          <p>Кыргызстан боюнча ишенимдүү туристтик компания.</p>
+        </div>
+        <div class="footer-links">
+          <a href="https://instagram.com/razak.travel" target="_blank" rel="noreferrer"><i class="fab fa-instagram"></i> Instagram</a>
+          <a href="https://wa.me/996776660062" target="_blank" rel="noreferrer"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          <a href="tel:+996776660062"><i class="fas fa-phone"></i> Чалуу</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <button class="scroll-to-top" id="scrollToTop" type="button" aria-label="Жогору чыгуу">&uarr;</button>
+
+  <div class="floating-whatsapp">
+    <button class="floating-main" id="floatingWhatsappToggle" type="button" aria-label="WhatsApp">
+      <span>WA</span>
+    </button>
+    <div class="floating-panel" id="floatingWhatsappPanel">
+      <a href="#" data-whatsapp-action="book"><i class="fab fa-whatsapp"></i> Тур брондоо</a>
+      <a href="#" data-whatsapp-action="question"><i class="fas fa-comment-dots"></i> Суроо берүү</a>
+      <a href="#" data-whatsapp-action="vip"><i class="fas fa-star"></i> VIP Тур</a>
+      <a href="#" data-whatsapp-action="custom"><i class="fas fa-route"></i> Ыңгайлаштырылган сапар</a>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="Сүрөттү толук экранда көрүү" aria-hidden="true">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Жабуу">&times;</button>
+      <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Алдагы сүрөт">&#8249;</button>
+      <img id="lightboxImg" src="" alt="" />
+      <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Кийинки сүрөт">&#8250;</button>
+      <div class="lightbox-counter" id="lightboxCounter"></div>
+    </div>
+  </div>
+
+  <div class="booking-modal" id="bookingModal" aria-hidden="true" role="dialog" aria-label="Брондоо формасы">
+    <div class="booking-backdrop" data-close-modal></div>
+    <div class="booking-dialog glass-card">
+      <button class="modal-close" data-close-modal aria-label="Жабуу">&times;</button>
+      <div class="modal-copy">
+        <span class="eyebrow">Брондоо</span>
+        <h3>Брондоо</h3>
+        <p id="selectedTourLabel"></p>
+      </div>
+
+      <form id="bookingForm" class="booking-form">
+        <input type="hidden" name="tourId" id="tourId" />
+        <input type="hidden" name="tourName" id="tourName" />
+        <input type="hidden" name="tourPrice" id="tourPrice" />
+        <input type="hidden" name="categoryId" id="categoryId" />
+        <input type="hidden" name="categoryName" id="categoryName" />
+        <label>
+          <span>Атыңыз</span>
+          <input type="text" name="userName" id="userName" required placeholder="Толук атыңыз" />
+        </label>
+        <label>
+          <span>Телефон / WhatsApp</span>
+          <input type="tel" name="phoneNumber" required placeholder="+996..." />
+        </label>
+        <div class="form-row">
+          <label>
+            <span>Каалаган дата</span>
+            <input type="date" name="departureDate" />
+          </label>
+          <label>
+            <span>Конок саны</span>
+            <input type="number" name="seatCount" min="1" max="50" value="1" />
+          </label>
+        </div>
+        <label>
+          <span>Эскертүү</span>
+          <textarea name="pickupNotes" rows="3" placeholder="Атайын өтүнүчтөр..."></textarea>
+        </label>
+        <div class="form-status" id="formStatus"></div>
+        <button type="submit" class="btn btn-primary submit-btn">Бронь жөнөтүү</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/tour-detail.js"></script>
+</body>
+</html>
