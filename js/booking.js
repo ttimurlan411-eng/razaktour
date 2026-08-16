@@ -42,6 +42,8 @@
     const locale = document.documentElement.lang || 'en';
     const map = {
       selectedTour: { ky: 'Тандалган тур', ru: 'Выбранный тур', en: 'Selected tour', kk: 'Таңдалған тур', tr: 'Seçilen tur' },
+      bookingSuccess: { ky: 'Брондоо жиберилди. Биз жакында байланышабыз.', ru: 'Бронь отправлена. Мы скоро свяжемся.', en: 'Booking sent. We will contact you soon.', kk: 'Бронь жіберілді. Біз жақында хабарласамыз.', tr: 'Rezervasyon gönderildi. Yakında sizinle iletişime geçeceğiz.' },
+      bookingError: { ky: 'Брондоо жиберилген жок. Кайра аракет кылыңыз.', ru: 'Не удалось отправить бронь.', en: 'Booking could not be sent.', kk: 'Бронь жіберілмеді.', tr: 'Rezervasyon gönderilemedi.' },
     };
     const lang = locale === 'ky' ? 'ky' : locale;
     return map[key]?.[lang] ?? map[key]?.en ?? key;
@@ -104,16 +106,22 @@
           statusEl.style.color = 'var(--teal)';
         }
         this.reset();
-        setTimeout(() => {
-          const waUrl = 'https://wa.me/996776660062?text=' + encodeURIComponent(message);
-          window.open(waUrl, '_blank', 'noopener');
-        }, 800);
       } catch (err) {
         console.error('Booking insert failed:', err);
         if (statusEl) {
           statusEl.textContent = t('bookingError');
           statusEl.style.color = '#ef4444';
         }
+        return;
+      }
+
+      try {
+        setTimeout(() => {
+          const waUrl = 'https://wa.me/996776660062?text=' + encodeURIComponent(message);
+          window.open(waUrl, '_blank', 'noopener');
+        }, 800);
+      } catch (err) {
+        console.error('Post-booking action failed:', err);
       }
     });
   }

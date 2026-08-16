@@ -41,7 +41,13 @@ async function apiInsert(table, data) {
     throw new Error('Booking failed (' + response.status + '): ' + errorText);
   }
 
-  const result = await response.json();
+  let result = null;
+  try {
+    result = await response.json();
+  } catch (_) {
+    console.log('BOOKING SUCCESS (empty response body)');
+    return null;
+  }
   console.log('BOOKING SUCCESS', result);
   return result;
 }

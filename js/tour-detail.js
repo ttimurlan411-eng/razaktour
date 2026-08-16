@@ -617,7 +617,10 @@
     if (catIdEl) catIdEl.value = currentTour.category_id || '';
     if (catNameEl) catNameEl.value = currentCategory ? currentCategory.name : '';
     if (label) label.textContent = getLocalizedTitle(currentTour.title);
-    if (statusEl) statusEl.textContent = '';
+    if (statusEl) {
+      statusEl.textContent = '';
+      statusEl.style.color = '';
+    }
     if (seatCountEl) seatCountEl.value = guestCount;
 
     var userName = document.getElementById('userName');
@@ -630,6 +633,11 @@
     modal.classList.remove('is-open');
     modal.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
+    var statusEl = document.getElementById('formStatus');
+    if (statusEl) {
+      statusEl.textContent = '';
+      statusEl.style.color = '';
+    }
   }
 
   async function submitBooking(e) {
@@ -668,17 +676,23 @@
         statusEl.style.color = 'var(--success)';
       }
       e.currentTarget.reset();
-      setTimeout(function () {
-        var waUrl = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(message);
-        window.open(waUrl, '_blank', 'noopener');
-      }, 800);
-      setTimeout(closeBookingModal, 2500);
     } catch (err) {
       console.error('Booking failed:', err);
       if (statusEl) {
         statusEl.textContent = s('bookingError');
         statusEl.style.color = 'var(--error)';
       }
+      return;
+    }
+
+    try {
+      setTimeout(function () {
+        var waUrl = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(message);
+        window.open(waUrl, '_blank', 'noopener');
+      }, 800);
+      setTimeout(closeBookingModal, 2500);
+    } catch (err) {
+      console.error('Post-booking action failed:', err);
     }
   }
 

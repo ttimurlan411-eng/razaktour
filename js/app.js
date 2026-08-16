@@ -33,13 +33,13 @@ const translations = {
     destinationsDescription: 'Тоо саякаттары, көлдөр, эс алуу, маданий жайлар жана башка багыттар боюнча турларды бир нече секундда таба аласыз.',
     aboutEyebrow: 'Эмне үчүн бизди тандашат',
     aboutTitle: 'Эмне үчүн Razak Travel?',
-    aboutDescription: 'Тажрыйбалуу командабыз ар бир саякатты алдын ала уюштуруп, сиздин эс алууңузду мүмкүн болушунча ыңгайлуу жана коопсуз өткөрүүгө жардам берет.',
+    aboutDescription: 'Razak Travel — Кыргызстан боюнча ишенимдүү жана сапаттуу туристтик кызматтарды сунуштаган компания. Биз ар бир саякатты майда-баратына чейин уюштуруп, кардарларга коопсуз, ыңгайлуу жана жагымдуу эс алуу тартуулоону максат кылабыз.',
     aboutPointOneTitle: 'WhatsApp аркылуу тез байланыш',
-    aboutPointOneBody: 'Тур боюнча кеңеш алуу, орун брондоо жана жеке маршрут уюштуруу үчүн биз менен WhatsApp аркылуу түз байланышыңыз.',
-    aboutPointTwoTitle: 'Үч тилде тейлөө',
-    aboutPointTwoBody: 'Сайт кыргыз, орус жана англис тилдеринде жеткиликтүү болгондуктан, маалыматты өзүңүзгө ыңгайлуу тилде ала аласыз.',
-    aboutPointThreeTitle: 'Динамикалык каталог',
-    aboutPointThreeBody: 'Турлар, категориялар жана брондоолор Supabase базаңыз менен түз иштейт.',
+    aboutPointOneBody: 'Суроолоруңузга тез жооп алып, тур тандоо, орун брондоо же жеке маршрут түзүү үчүн биздин менеджер менен WhatsApp аркылуу түз байланышыңыз.',
+    aboutPointTwoTitle: 'Көп тилдүү кызмат көрсөтүү',
+    aboutPointTwoBody: 'Razak Travel сайты кыргыз, орус, англис, казак жана түрк тилдеринде жеткиликтүү. Өзүңүзгө ыңгайлуу тилди тандап, бардык маалыматты оңой пайдалана аласыз.',
+    aboutPointThreeTitle: 'Ар дайым жаңыланып турган турлар',
+    aboutPointThreeBody: 'Турлар, категориялар, баалар жана жеткиликтүү орундар дайыма жаңыланып турат. Ар бир маалымат актуалдуу болуп, кардарларга эң акыркы сунуштар көрсөтүлөт.',
     contactEyebrow: 'Байланыш',
     contactTitle: 'Жөнөкөй жана ишенимдүү кызмат',
     contactDescription: 'Баары жөнөкөй жана ыңгайлуу. Тур тандоо, брондоо жана биз менен байланышуу бир нече эле кадам менен ишке ашат.',
@@ -71,7 +71,7 @@ const translations = {
     bookingError: 'Брондоо жиберилген жок. Кайра аракет кылыңыз же WhatsApp жазыңыз.',
     loadingError: 'Маалымат жүктөөдө ката кетти. Кийинчерээк кайра кириңиз.',
     destinationFallback: 'Кыргызстан',
-    testimonialsTitle: 'Кардарлар эмне дейт',
+    testimonialsTitle: 'Кардарлардын пикири',
     readMore: 'Толук окуу',
     bookTour: 'Турду брондоо',
     loadingTours: 'Турлар жүктөлүүдө...',
@@ -122,13 +122,13 @@ const translations = {
     destinationsDescription: 'Горные походы, озёра, отдых, культурные места и другие направления — найдите нужный тур за несколько секунд.',
     aboutEyebrow: 'Почему выбирают нас',
     aboutTitle: 'Почему Razak Travel?',
-    aboutDescription: 'Наша опытная команда заранее организует каждую поездку и сделает ваш отдых максимально удобным и безопасным.',
+    aboutDescription: 'Razak Travel — надёжная компания, предлагающая качественные туристические услуги по Кыргызстану. Мы организуем каждую поездку до мелочей, чтобы наши клиенты получили безопасный, удобный и приятный отдых.',
     aboutPointOneTitle: 'Быстрое общение через WhatsApp',
-    aboutPointOneBody: 'Получите консультацию по туру, забронируйте место или составьте индивидуальный маршрут — напишите нам в WhatsApp.',
-    aboutPointTwoTitle: 'Обслуживание на трёх языках',
-    aboutPointTwoBody: 'Сайт доступен на кыргызском, русском и английском языках — выбирайте удобный для вас язык.',
-    aboutPointThreeTitle: 'Динамический каталог',
-    aboutPointThreeBody: 'Туры, категории и бронирования подключены к вашему текущему Supabase-бэкенду.',
+    aboutPointOneBody: 'Получите быстрый ответ на ваши вопросы, выберите тур, забронируйте место или составьте индивидуальный маршрут — свяжитесь с нашим менеджером напрямую в WhatsApp.',
+    aboutPointTwoTitle: 'Мультиязычная поддержка',
+    aboutPointTwoBody: 'Сайт Razak Travel доступен на кыргызском, русском, английском, казахском и турецком языках. Выберите удобный язык и получайте всю информацию без затруднений.',
+    aboutPointThreeTitle: 'Всегда актуальный каталог туров',
+    aboutPointThreeBody: 'Туры, категории, цены и наличие мест постоянно обновляются. Каждая публикация актуальна, а клиентам показываются самые последние предложения.',
     contactEyebrow: 'Контакты',
     contactTitle: 'Простой и надёжный сервис',
     contactDescription: 'Всё просто и удобно. Выбор тура, бронирование и связь с нами занимают всего несколько шагов.',
@@ -160,7 +160,7 @@ const translations = {
     bookingError: 'Не удалось отправить бронь. Попробуйте снова или напишите в WhatsApp.',
     loadingError: 'Не удалось загрузить данные. Попробуйте позже.',
     destinationFallback: 'Кыргызстан',
-    testimonialsTitle: 'Что говорят клиенты',
+    testimonialsTitle: 'Отзывы клиентов',
     readMore: 'Читать далее',
     bookTour: 'Забронировать тур',
     loadingTours: 'Загрузка туров...',
@@ -211,13 +211,13 @@ const translations = {
     destinationsDescription: 'Mountain hikes, lakes, recreation, cultural sites, and more — find the right tour in seconds.',
     aboutEyebrow: 'Why choose us',
     aboutTitle: 'Why Razak Travel?',
-    aboutDescription: 'Our experienced team organises every trip in advance and helps make your holiday as comfortable and safe as possible.',
+    aboutDescription: 'Razak Travel is a trusted company offering quality travel services across Kyrgyzstan. We organise every trip down to the smallest detail, ensuring our clients enjoy a safe, comfortable, and memorable experience.',
     aboutPointOneTitle: 'Fast communication via WhatsApp',
-    aboutPointOneBody: 'Get tour advice, book a spot, or plan a custom route — reach us directly on WhatsApp.',
-    aboutPointTwoTitle: 'Service in three languages',
-    aboutPointTwoBody: 'The website is available in Kyrgyz, Russian, and English so you can access information in the language you prefer.',
-    aboutPointThreeTitle: 'Dynamic catalog',
-    aboutPointThreeBody: 'Tours, categories, and bookings sync with your existing Supabase backend.',
+    aboutPointOneBody: 'Get instant answers to your questions, choose a tour, book a seat, or plan a custom itinerary — contact our manager directly on WhatsApp.',
+    aboutPointTwoTitle: 'Multilingual service',
+    aboutPointTwoBody: 'The Razak Travel website is available in Kyrgyz, Russian, English, Kazakh, and Turkish. Choose your preferred language and access all information with ease.',
+    aboutPointThreeTitle: 'Always up-to-date tour catalogue',
+    aboutPointThreeBody: 'Tours, categories, prices, and available seats are updated continuously. Every listing stays current, and clients are shown the very latest offers.',
     contactEyebrow: 'Contact',
     contactTitle: 'Simple and reliable service',
     contactDescription: 'Everything is easy and convenient. Choosing a tour, booking, and contacting us takes just a few steps.',
@@ -249,7 +249,7 @@ const translations = {
     bookingError: 'Booking could not be sent. Please try again or message us on WhatsApp.',
     loadingError: 'Could not load data. Please try again later.',
     destinationFallback: 'Kyrgyzstan',
-    testimonialsTitle: 'What clients say',
+    testimonialsTitle: 'Client Reviews',
     readMore: 'Read more',
     bookTour: 'Book Tour',
     loadingTours: 'Loading tours...',
@@ -300,13 +300,13 @@ const translations = {
     destinationsDescription: 'Тау серуендері, көлдер, демалыс, мәдени жерлер және басқа бағыттар бойынша турларды бірнеше секундта таба аласыз.',
     aboutEyebrow: 'Неге бізді таңдайды',
     aboutTitle: 'Неге Razak Travel?',
-    aboutDescription: 'Тәжірибелі командамыз әрбір саяхатты алдын ала ұйымдастырып, демалысыңызды мүмкіндігінше ыңғайлы және қауіпсіз өткізуге көмектеседі.',
+    aboutDescription: 'Razak Travel — Қырғызстан бойынша сенімді және сапалы туристік қызметтер көрсететін компания. Біз әрбір саяхаттың түйіндеріне дейін ұйымдастырып, клиенттерге қауіпсіз, ыңғайлы және жағымды демалыс сыйлауды мақсат етеміз.',
     aboutPointOneTitle: 'WhatsApp арқылы жылдам байланыс',
-    aboutPointOneBody: 'Тур бойынша кеңес алу, орын брондау немесе жеке маршрут ұйымдастыру үшін бізбен WhatsApp арқылы тікелей байланысыңыз.',
-    aboutPointTwoTitle: 'Үш тілде қызмет',
-    aboutPointTwoBody: 'Сайт қырғыз, орыс және ағылшын тілдерінде қол жетімді, сондықтан қажетті ақпаратты ыңғайлы тілде ала аласыз.',
-    aboutPointThreeTitle: 'Динамикалық каталог',
-    aboutPointThreeBody: 'Турлар, категориялар және броньдар Supabase базаңызбен тікелей жұмыс істейді.',
+    aboutPointOneBody: 'Сұрақтарыңызға жылдам жауап алып, тур таңдап, орын брондау немесе жеке маршрут жасау үшін менеджерімізбен WhatsApp арқылы тікелей байланысыңыз.',
+    aboutPointTwoTitle: 'Көп тілді қызмет көрсету',
+    aboutPointTwoBody: 'Razak Travel сайты қырғыз, орыс, ағылшын, қазақ және түркі тілдерінде қол жетімді. Өзіңізге ыңғайлы тілді таңдап, барлық ақпаратты оңай пайдалана аласыз.',
+    aboutPointThreeTitle: 'Әрдайым жаңаланып тұратын турлар',
+    aboutPointThreeBody: 'Турлар, категориялар, бағалар және бос орындар үнемі жаңаланып тұрады. Әрбір ақпарат өзекті болып, клиенттерге ең соңғы ұсыныстар көрсетіледі.',
     contactEyebrow: 'Байланыс',
     contactTitle: 'Қарапайым және сенімді қызмет',
     contactDescription: 'Бәрі оңай және ыңғайлы. Тур таңдау, брондау және бізбен байланысу бірнеше қадаммен жүзеге асады.',
@@ -338,7 +338,7 @@ const translations = {
     bookingError: 'Бронь жіберілмеді. Қайта көріңіз немесе WhatsApp жазыңыз.',
     loadingError: 'Деректерді жүктеу мүмкін болмады. Кейінірек қайталап көріңіз.',
     destinationFallback: 'Қырғызстан',
-    testimonialsTitle: 'Клиенттер не дейді',
+    testimonialsTitle: 'Клиенттердің пікірлері',
     readMore: 'Толық оқу',
     bookTour: 'Турды брондау',
     loadingTours: 'Турлар жүктелуде...',
@@ -389,13 +389,13 @@ const translations = {
     destinationsDescription: 'Dağ yürüyüşleri, göller, dinlenme, kültürel yerler ve daha fazlası — birkaç saniyede doğru turu bulun.',
     aboutEyebrow: 'Neden bizi tercih ediyorlar',
     aboutTitle: 'Neden Razak Travel?',
-    aboutDescription: 'Tecrübeli ekibimiz her yolculuğu önceden organize eder ve tatilinizi mümkün olduğunca konforlu ve güvenli geçirmenize yardımcı olur.',
+    aboutDescription: 'Razak Travel, Kırgızistan genelinde güvenilir ve kaliteli turizm hizmetleri sunan bir şirkettir. Her yolculuğu en ince detayına kadar organize ederek müşterilerimize güvenli, konforlu ve unutulmaz bir tatil yaşatmayı hedefliyoruz.',
     aboutPointOneTitle: 'WhatsApp ile hızlı iletişim',
-    aboutPointOneBody: 'Tur hakkında bilgi alın, yer ayırtın veya özel rota oluşturun — bize WhatsApp üzerinden ulaşın.',
-    aboutPointTwoTitle: 'Üç dilde hizmet',
-    aboutPointTwoBody: 'Site Kırgızca, Rusça ve İngilizce olarak erişilebilir, böylece bilgiyi tercih ettiğiniz dilde alabilirsiniz.',
-    aboutPointThreeTitle: 'Dinamik katalog',
-    aboutPointThreeBody: 'Turlar, kategoriler ve rezervasyonlar mevcut Supabase arka uç ile senkronize olur.',
+    aboutPointOneBody: 'Sorularınıza anında yanıt alın, tur seçin, yer ayırtın veya özel bir rota oluşturun — yöneticimizle doğrudan WhatsApp üzerinden iletişime geçin.',
+    aboutPointTwoTitle: 'Çok dilli hizmet',
+    aboutPointTwoBody: 'Razak Travel web sitesi Kırgızca, Rusça, İngilizce, Kazakça ve Türkçe olarak erişilebilir. Tercih ettiğiniz dili seçerek tüm bilgilere kolayca ulaşabilirsiniz.',
+    aboutPointThreeTitle: 'Her zaman güncel tur kataloğu',
+    aboutPointThreeBody: 'Turlar, kategoriler, fiyatlar ve müsaitlik durumları sürekli olarak güncellenir. Her ilan güncel kalır ve müşterilere en son teklifler gösterilir.',
     contactEyebrow: 'İletişim',
     contactTitle: 'Basit ve güvenilir hizmet',
     contactDescription: 'Her şey basit ve kullanışlı. Tur seçimi, rezervasyon ve bizimle iletişim birkaç adımda gerçekleşir.',
@@ -427,7 +427,7 @@ const translations = {
     bookingError: 'Rezervasyon gönderilemedi. Tekrar deneyin veya WhatsApp yazın.',
     loadingError: 'Veriler yüklenemedi. Daha sonra tekrar deneyin.',
     destinationFallback: 'Kırgızistan',
-    testimonialsTitle: 'Müşteriler ne diyor',
+    testimonialsTitle: 'Müşteri Yorumları',
     readMore: 'Devamını oku',
     bookTour: 'Tur Rezervasyonu',
     loadingTours: 'Turlar yükleniyor...',
@@ -638,7 +638,10 @@ function openBookingModal(tour, category) {
   modal.setAttribute('aria-hidden', 'false');
 
   const statusEl = document.getElementById('formStatus');
-  if (statusEl) statusEl.textContent = '';
+  if (statusEl) {
+    statusEl.textContent = '';
+    statusEl.style.color = '';
+  }
 
   const tourId = document.getElementById('tourId');
   const tourName = document.getElementById('tourName');
@@ -669,9 +672,16 @@ function closeBookingModal() {
   if (!modal) return;
   modal.classList.remove('is-open');
   modal.setAttribute('aria-hidden', 'true');
+  const statusEl = document.getElementById('formStatus');
+  if (statusEl) {
+    statusEl.textContent = '';
+    statusEl.style.color = '';
+  }
 }
 
 function setupBookingForm() {
+  const modal = document.getElementById('bookingModal');
+  if (!modal) return;
   const form = document.getElementById('bookingForm');
   if (!form) return;
   form.addEventListener('submit', submitBooking);
@@ -730,17 +740,23 @@ async function submitBooking(event) {
       statusEl.style.color = 'var(--teal)';
     }
     event.currentTarget.reset();
-    setTimeout(() => {
-      const waUrl = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(message);
-      window.open(waUrl, '_blank', 'noopener');
-    }, 800);
-    setTimeout(closeBookingModal, 2000);
   } catch (err) {
     console.error('Booking insert failed:', err);
     if (statusEl) {
       statusEl.textContent = t('bookingError');
       statusEl.style.color = '#ef4444';
     }
+    return;
+  }
+
+  try {
+    setTimeout(() => {
+      const waUrl = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(message);
+      window.open(waUrl, '_blank', 'noopener');
+    }, 800);
+    setTimeout(closeBookingModal, 2000);
+  } catch (err) {
+    console.error('Post-booking action failed:', err);
   }
 }
 
